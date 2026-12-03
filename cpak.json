@@ -4,7 +4,7 @@
   "name": "Thunderbird",
   "description": "Manage email, calendars and contacts.",
   "version": "155.0.1",
-  "image": "ghcr.io/containerpak/thunderbird@sha256:d8cd21bbb56bc3adf21be22b01e28f3824bd26000e4f6317c5844c85999f2425",
+  "image": "ghcr.io/containerpak/thunderbird@sha256:d182d56204b902c242dea95b8cbcaa24f0f18c16bf453138d419ba26292394ee",
   "binaries": [
     "/usr/bin/thunderbird"
   ],
